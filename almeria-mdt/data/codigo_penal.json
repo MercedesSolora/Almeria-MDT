@@ -1,0 +1,16 @@
+[
+  {
+    "id": "1.0.1",
+    "nombre": "Conducción sin carnet",
+    "multa": 1750,
+    "puntos": 4,
+    "vehiculo": true
+  },
+  {
+    "id": "1.0.3",
+    "nombre": "Sin seguro activo",
+    "multa": 1750,
+    "puntos": 0,
+    "vehiculo": true
+  }
+]

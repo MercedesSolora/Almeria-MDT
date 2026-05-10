@@ -1,0 +1,1192 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ALMERÍA RP - MDT</title>
+
+    <!-- FONTS -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- ICONS -->
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- CSS -->
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- ===================================================== -->
+    <!-- BACKGROUND FX -->
+    <!-- ===================================================== -->
+
+    <div class="bg-grid"></div>
+    <div class="bg-glow glow-1"></div>
+    <div class="bg-glow glow-2"></div>
+    <div class="bg-glow glow-3"></div>
+
+    <!-- ===================================================== -->
+    <!-- MAIN DASHBOARD -->
+    <!-- ===================================================== -->
+
+    <main class="dashboard">
+
+        <!-- ===================================================== -->
+        <!-- SIDEBAR -->
+        <!-- ===================================================== -->
+
+        <aside class="sidebar glass">
+
+            <!-- LOGO -->
+
+            <div class="sidebar-logo">
+
+                <div class="logo-shield">
+
+                    <i class="fa-solid fa-shield-halved"></i>
+
+                </div>
+
+                <div class="logo-text">
+
+                    <h1>ALMERÍA RP</h1>
+                    <p>Police MDT System</p>
+
+                </div>
+
+            </div>
+
+            <!-- NAVIGATION -->
+
+            <nav class="sidebar-nav">
+
+                <button class="nav-btn active">
+
+                    <i class="fa-solid fa-calculator"></i>
+                    <span>Calculadora</span>
+
+                </button>
+
+                <button class="nav-btn">
+
+                    <i class="fa-solid fa-clock-rotate-left"></i>
+                    <span>Historial</span>
+
+                </button>
+
+                <button class="nav-btn">
+
+                    <i class="fa-solid fa-user-group"></i>
+                    <span>Personas</span>
+
+                </button>
+
+                <button class="nav-btn">
+
+                    <i class="fa-solid fa-car"></i>
+                    <span>Vehículos</span>
+
+                </button>
+
+                <button class="nav-btn">
+
+                    <i class="fa-solid fa-file-lines"></i>
+                    <span>Documentos</span>
+
+                </button>
+
+                <button class="nav-btn">
+
+                    <i class="fa-solid fa-gear"></i>
+                    <span>Configuración</span>
+
+                </button>
+
+                <button class="nav-btn">
+
+                    <i class="fa-solid fa-circle-question"></i>
+                    <span>Ayuda</span>
+
+                </button>
+
+            </nav>
+
+            <!-- FOOTER STATUS -->
+
+            <div class="sidebar-footer">
+
+                <div class="footer-signal">
+
+                    <i class="fa-solid fa-tower-broadcast"></i>
+
+                </div>
+
+                <div class="footer-info">
+
+                    <h4>SISTEMA CONECTADO</h4>
+
+                    <p>Servidor: ALMERÍA RP 01</p>
+
+                    <div class="online-status">
+
+                        <div class="online-dot"></div>
+
+                        <span>Todos los sistemas operativos</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </aside>
+
+        <!-- ===================================================== -->
+        <!-- HEADER -->
+        <!-- ===================================================== -->
+
+        <header class="header glass">
+
+            <!-- LEFT -->
+
+            <div class="header-left">
+
+                <h1>ALMERÍA RP</h1>
+
+                <p>Calculadora del Código Penal</p>
+
+            </div>
+
+            <!-- RIGHT -->
+
+            <div class="header-right">
+
+                <!-- DATE -->
+
+                <div class="header-card">
+
+                    <span>FECHA</span>
+
+                    <h3 id="currentDate">
+                        10 MAYO 2026
+                    </h3>
+
+                </div>
+
+                <!-- TIME -->
+
+                <div class="header-card">
+
+                    <span>HORA</span>
+
+                    <h3 id="currentTime">
+                        21:48
+                    </h3>
+
+                </div>
+
+                <!-- USER -->
+
+                <div class="officer-card">
+
+                    <div class="officer-avatar">
+
+                        <i class="fa-solid fa-user-shield"></i>
+
+                    </div>
+
+                    <div class="officer-info">
+
+                        <h3>OFICIAL ALMERÍA</h3>
+
+                        <p>Badge #A-1276</p>
+
+                        <div class="status-row">
+
+                            <div class="online-dot"></div>
+
+                            <span>EN LÍNEA</span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </header>
+
+        <!-- ===================================================== -->
+        <!-- MAIN CONTENT -->
+        <!-- ===================================================== -->
+
+        <section class="main-panel glass">
+
+            <!-- TITLE -->
+
+            <div class="main-title">
+
+                <h1>CÓDIGO PENAL</h1>
+
+                <p>Selecciona los artículos aplicables</p>
+
+            </div>
+
+            <!-- SEARCH -->
+
+            <div class="search-container">
+
+                <div class="search-box">
+
+                    <i class="fa-solid fa-magnifying-glass"></i>
+
+                    <input
+                        type="text"
+                        placeholder="Buscar artículo, palabra clave, delito..."
+                        id="searchInput"
+                    >
+
+                </div>
+
+                <button class="filter-btn">
+
+                    <i class="fa-solid fa-sliders"></i>
+
+                    <span>Filtros</span>
+
+                </button>
+
+            </div>
+
+            <!-- CHAPTER -->
+
+            <div class="chapter-card">
+
+                <div class="chapter-left">
+
+                    <div class="chapter-icon">
+
+                        <i class="fa-solid fa-book"></i>
+
+                    </div>
+
+                    <div class="chapter-info">
+
+                        <h2>CAPÍTULO IV</h2>
+
+                        <p>
+                            Artículos contra las armas y contra la salud
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <i class="fa-solid fa-chevron-down"></i>
+
+            </div>
+
+            <!-- ARTICLES -->
+
+            <div class="articles-container" id="articlesContainer">
+
+                <!-- ARTICLE -->
+
+                <div class="article-card">
+
+                    <div class="article-left">
+
+                        <div class="article-icon">
+
+                            <i class="fa-solid fa-gun"></i>
+
+                        </div>
+
+                        <div class="article-info">
+
+                            <h3>Artículo 4.0</h3>
+
+                            <p>
+                                Tenencia ilícita de armas de fuego sin licencia.
+                            </p>
+
+                            <div class="article-stats">
+
+                                <div class="stat-pill">
+
+                                    <i class="fa-solid fa-money-bill-wave"></i>
+
+                                    <span>10.000 €</span>
+
+                                </div>
+
+                                <div class="stat-pill">
+
+                                    <i class="fa-solid fa-handcuffs"></i>
+
+                                    <span>2 a 4 años</span>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <button class="add-btn">
+
+                        <i class="fa-solid fa-plus"></i>
+
+                        Añadir
+
+                    </button>
+
+                </div>
+
+                <!-- ARTICLE -->
+
+                <div class="article-card">
+
+                    <div class="article-left">
+
+                        <div class="article-icon">
+
+                            <i class="fa-solid fa-cannabis"></i>
+
+                        </div>
+
+                        <div class="article-info">
+
+                            <h3>Artículo 4.1</h3>
+
+                            <p>
+                                Tráfico, cultivo o elaboración de drogas.
+                            </p>
+
+                            <div class="article-stats">
+
+                                <div class="stat-pill">
+
+                                    <i class="fa-solid fa-money-bill-wave"></i>
+
+                                    <span>15.000 €</span>
+
+                                </div>
+
+                                <div class="stat-pill">
+
+                                    <i class="fa-solid fa-handcuffs"></i>
+
+                                    <span>3 a 6 años</span>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <button class="add-btn">
+
+                        <i class="fa-solid fa-plus"></i>
+
+                        Añadir
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ===================================================== -->
+        <!-- RIGHT PANEL -->
+        <!-- ===================================================== -->
+
+        <aside class="summary-panel glass">
+
+            <!-- TITLE -->
+
+            <div class="summary-title">
+
+                <h2>RESUMEN DE CONDENA</h2>
+
+            </div>
+
+            <!-- SELECTED ARTICLES -->
+
+            <div class="selected-list">
+
+                <!-- SELECTED -->
+
+                <div class="selected-card">
+
+                    <div class="selected-top">
+
+                        <h3>Artículo 4.0</h3>
+
+                        <button class="remove-btn">
+
+                            <i class="fa-solid fa-xmark"></i>
+
+                        </button>
+
+                    </div>
+
+                    <p>
+                        Tenencia ilícita de armas de fuego sin licencia.
+                    </p>
+
+                    <div class="selected-stats">
+
+                        <span>
+
+                            <i class="fa-solid fa-money-bill-wave"></i>
+                            10.000 €
+
+                        </span>
+
+                        <span>
+
+                            <i class="fa-solid fa-handcuffs"></i>
+                            2 a 4 años
+
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- TOTALS -->
+
+            <div class="totals-grid">
+
+                <div class="total-card">
+
+                    <span>TOTAL MULTA</span>
+
+                    <h1>28.000 €</h1>
+
+                </div>
+
+                <div class="total-card">
+
+                    <span>TOTAL DETENCIÓN</span>
+
+                    <h1>5 a 12 años</h1>
+
+                </div>
+
+            </div>
+
+            <!-- CLEAR -->
+
+            <button class="clear-btn">
+
+                <i class="fa-solid fa-trash"></i>
+
+                Limpiar todo
+
+            </button>
+
+            <!-- LICENSE -->
+
+            <div class="license-panel">
+
+                <h2>CARNET DE CONDUCIR</h2>
+
+                <div class="license-ring">
+
+                    <div class="ring-inner">
+
+                        <h1>12 / 15</h1>
+
+                        <p>PUNTOS RESTANTES</p>
+
+                    </div>
+
+                </div>
+
+                <div class="penalty-badge">
+
+                    -3 puntos
+
+                </div>
+
+                <p class="license-text">
+
+                    Esta condena conlleva la pérdida
+                    de puntos en su carnet de conducir
+                    según la normativa vigente.
+
+                </p>
+
+                <button class="history-btn">
+
+                    <i class="fa-solid fa-clock-rotate-left"></i>
+
+                    Ver historial de puntos
+
+                </button>
+
+            </div>
+
+        </aside>
+
+        <!-- ===================================================== -->
+        <!-- FOOTER -->
+        <!-- ===================================================== -->
+
+        <footer class="footer glass">
+
+            <div class="footer-left">
+
+                <div class="footer-icon">
+
+                    <i class="fa-solid fa-shield"></i>
+
+                </div>
+
+                <div class="footer-text">
+
+                    <h2>
+                        Condena calculada correctamente
+                    </h2>
+
+                    <p>
+                        Revisa el resumen y aplica la condena
+                        al ciudadano.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <button class="apply-btn">
+
+                <i class="fa-solid fa-gavel"></i>
+
+                Aplicar condena
+
+            </button>
+
+        </footer>
+
+    </main>
+
+    <!-- ===================================================== -->
+    <!-- JAVASCRIPT -->
+    <!-- ===================================================== -->
+
+    <script src="app.js"></script>
+
+</body>
+
+</html><!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8" />
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    />
+
+    <title>ALMERÍA RP MDT</title>
+
+    <!-- =====================================================
+         GOOGLE FONT
+    ====================================================== -->
+
+    <link
+        rel="preconnect"
+        href="https://fonts.googleapis.com"
+    />
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    />
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet"
+    />
+
+    <!-- =====================================================
+         FONT AWESOME
+    ====================================================== -->
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+
+    <!-- =====================================================
+         CSS
+    ====================================================== -->
+
+    <link
+        rel="stylesheet"
+        href="./style.css"
+    />
+
+</head>
+
+<body>
+
+    <!-- =====================================================
+         BACKGROUND GLOW
+    ====================================================== -->
+
+    <div class="bg-overlay"></div>
+
+    <div class="bg-grid"></div>
+
+    <!-- =====================================================
+         DASHBOARD
+    ====================================================== -->
+
+    <div class="dashboard">
+
+        <!-- =================================================
+             SIDEBAR
+        ================================================== -->
+
+        <aside class="sidebar glass">
+
+            <!-- =============================================
+                 LOGO
+            ============================================== -->
+
+            <div class="sidebar-logo">
+
+                <div class="logo-shield">
+
+                    <i class="fa-solid fa-shield-halved"></i>
+
+                </div>
+
+                <div class="logo-text">
+
+                    <h1>ALMERÍA RP</h1>
+
+                    <p>Police Operating System</p>
+
+                </div>
+
+            </div>
+
+            <!-- =============================================
+                 NAVIGATION
+            ============================================== -->
+
+            <nav class="sidebar-nav">
+
+                <button class="nav-btn active">
+
+                    <i class="fa-solid fa-scale-balanced"></i>
+
+                    <span>Calculadora</span>
+
+                </button>
+
+                <button class="nav-btn">
+
+                    <i class="fa-solid fa-clock-rotate-left"></i>
+
+                    <span>Historial</span>
+
+                </button>
+
+                <button class="nav-btn">
+
+                    <i class="fa-solid fa-user"></i>
+
+                    <span>Personas</span>
+
+                </button>
+
+                <button class="nav-btn">
+
+                    <i class="fa-solid fa-car"></i>
+
+                    <span>Vehículos</span>
+
+                </button>
+
+                <button class="nav-btn">
+
+                    <i class="fa-solid fa-file-lines"></i>
+
+                    <span>Documentos</span>
+
+                </button>
+
+                <button class="nav-btn">
+
+                    <i class="fa-solid fa-gear"></i>
+
+                    <span>Configuración</span>
+
+                </button>
+
+                <button class="nav-btn">
+
+                    <i class="fa-solid fa-circle-question"></i>
+
+                    <span>Ayuda</span>
+
+                </button>
+
+            </nav>
+
+            <!-- =============================================
+                 SIDEBAR FOOTER
+            ============================================== -->
+
+            <div class="sidebar-footer">
+
+                <div class="server-status">
+
+                    <div class="status-dot"></div>
+
+                    <span>Sistema operativo</span>
+
+                </div>
+
+            </div>
+
+        </aside>
+
+        <!-- =================================================
+             MAIN CONTENT
+        ================================================== -->
+
+        <main class="main-content">
+
+            <!-- =============================================
+                 HEADER
+            ============================================== -->
+
+            <header class="header glass">
+
+                <!-- =========================================
+                     LEFT
+                ========================================== -->
+
+                <div class="header-left">
+
+                    <h1>ALMERÍA RP</h1>
+
+                    <p>
+                        Calculadora del Código Penal
+                    </p>
+
+                </div>
+
+                <!-- =========================================
+                     RIGHT
+                ========================================== -->
+
+                <div class="header-right">
+
+                    <!-- =====================================
+                         DATE
+                    ====================================== -->
+
+                    <div class="header-card">
+
+                        <i class="fa-solid fa-calendar-days"></i>
+
+                        <div>
+
+                            <span>Fecha</span>
+
+                            <h3 id="currentDate">
+                                00/00/0000
+                            </h3>
+
+                        </div>
+
+                    </div>
+
+                    <!-- =====================================
+                         TIME
+                    ====================================== -->
+
+                    <div class="header-card">
+
+                        <i class="fa-solid fa-clock"></i>
+
+                        <div>
+
+                            <span>Hora</span>
+
+                            <h3 id="currentTime">
+                                00:00:00
+                            </h3>
+
+                        </div>
+
+                    </div>
+
+                    <!-- =====================================
+                         USER
+                    ====================================== -->
+
+                    <div class="user-card">
+
+                        <div class="user-status"></div>
+
+                        <div>
+
+                            <span>Estado</span>
+
+                            <h3>OFICIAL ALMERÍA</h3>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </header>
+
+            <!-- =============================================
+                 CENTER CONTENT
+            ============================================== -->
+
+            <div class="content-grid">
+
+                <!-- =========================================
+                     MAIN PANEL
+                ========================================== -->
+
+                <section class="main-panel glass">
+
+                    <!-- =====================================
+                         TITLE
+                    ====================================== -->
+
+                    <div class="main-title">
+
+                        <h1>CÓDIGO PENAL</h1>
+
+                        <p>
+                            Selecciona los artículos aplicables
+                        </p>
+
+                    </div>
+
+                    <!-- =====================================
+                         SEARCH
+                    ====================================== -->
+
+                    <div class="search-container">
+
+                        <div class="search-box">
+
+                            <i class="fa-solid fa-magnifying-glass"></i>
+
+                            <input
+                                type="text"
+                                id="searchInput"
+                                placeholder="Buscar artículos..."
+                            />
+
+                        </div>
+
+                        <button class="filter-btn">
+
+                            <i class="fa-solid fa-filter"></i>
+
+                            Filtros
+
+                        </button>
+
+                    </div>
+
+                    <!-- =====================================
+                         CHAPTER CARD
+                    ====================================== -->
+
+                    <div class="chapter-card">
+
+                        <div class="chapter-left">
+
+                            <div class="chapter-icon">
+
+                                <i class="fa-solid fa-gavel"></i>
+
+                            </div>
+
+                            <div class="chapter-info">
+
+                                <h2>CAPÍTULO IV</h2>
+
+                                <p>
+                                    Artículos contra las armas
+                                    y contra la salud
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                        <i class="fa-solid fa-chevron-down"></i>
+
+                    </div>
+
+                    <!-- =====================================
+                         ARTICLES
+                    ====================================== -->
+
+                    <div
+                        class="articles-container"
+                        id="articlesContainer"
+                    >
+
+                    </div>
+
+                </section>
+
+                <!-- =========================================
+                     SUMMARY PANEL
+                ========================================== -->
+
+                <aside class="summary-panel glass">
+
+                    <!-- =====================================
+                         TITLE
+                    ====================================== -->
+
+                    <div class="summary-title">
+
+                        <h2>
+                            RESUMEN DE CONDENA
+                        </h2>
+
+                    </div>
+
+                    <!-- =====================================
+                         SELECTED ARTICLES
+                    ====================================== -->
+
+                    <div
+                        class="selected-list"
+                        id="selectedArticles"
+                    >
+
+                    </div>
+
+                    <!-- =====================================
+                         TOTALS
+                    ====================================== -->
+
+                    <div class="totals-grid">
+
+                        <!-- ================================
+                             TOTAL FINE
+                        ================================= -->
+
+                        <div class="total-card">
+
+                            <span>
+                                TOTAL MULTA
+                            </span>
+
+                            <h1 id="totalFine">
+                                €0
+                            </h1>
+
+                        </div>
+
+                        <!-- ================================
+                             TOTAL JAIL
+                        ================================= -->
+
+                        <div class="total-card">
+
+                            <span>
+                                TOTAL DETENCIÓN
+                            </span>
+
+                            <h1 id="totalJail">
+                                0M
+                            </h1>
+
+                        </div>
+
+                    </div>
+
+                    <!-- =====================================
+                         CLEAR BUTTON
+                    ====================================== -->
+
+                    <button
+                        class="clear-btn"
+                        id="clearBtn"
+                    >
+
+                        <i class="fa-solid fa-trash"></i>
+
+                        Limpiar todo
+
+                    </button>
+
+                    <!-- =====================================
+                         LICENSE PANEL
+                    ====================================== -->
+
+                    <div class="license-panel">
+
+                        <h2>
+                            CARNET DE CONDUCIR
+                        </h2>
+
+                        <!-- =================================
+                             RING
+                        ================================== -->
+
+                        <div class="license-ring">
+
+                            <div class="ring-inner">
+
+                                <h1 id="licensePoints">
+                                    12 / 15
+                                </h1>
+
+                                <p>
+                                    PUNTOS RESTANTES
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                        <!-- =================================
+                             PENALTY
+                        ================================== -->
+
+                        <div class="penalty-badge">
+
+                            -3 puntos
+
+                        </div>
+
+                        <!-- =================================
+                             TEXT
+                        ================================== -->
+
+                        <p class="license-text">
+
+                            La pérdida de puntos
+                            dependerá de los delitos
+                            cometidos durante la condena.
+
+                        </p>
+
+                        <!-- =================================
+                             BUTTON
+                        ================================== -->
+
+                        <button class="history-btn">
+
+                            <i class="fa-solid fa-clock-rotate-left"></i>
+
+                            Ver historial de puntos
+
+                        </button>
+
+                    </div>
+
+                </aside>
+
+            </div>
+
+            <!-- =============================================
+                 FOOTER
+            ============================================== -->
+
+            <footer class="footer glass">
+
+                <!-- =========================================
+                     LEFT
+                ========================================== -->
+
+                <div class="footer-left">
+
+                    <div class="footer-icon">
+
+                        <i class="fa-solid fa-shield"></i>
+
+                    </div>
+
+                    <div class="footer-text">
+
+                        <h2>
+                            Condena calculada correctamente
+                        </h2>
+
+                        <p>
+                            El sistema penal ha procesado
+                            correctamente todos los artículos.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <!-- =========================================
+                     APPLY BUTTON
+                ========================================== -->
+
+                <button
+                    class="apply-btn"
+                    id="applyBtn"
+                >
+
+                    <i class="fa-solid fa-check"></i>
+
+                    Aplicar condena
+
+                </button>
+
+            </footer>
+
+        </main>
+
+    </div>
+
+    <!-- =====================================================
+         JAVASCRIPT
+    ====================================================== -->
+
+    <script src="./app.js"></script>
+
+</body>
+
+</html>
